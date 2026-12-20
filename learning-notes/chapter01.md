@@ -51,7 +51,7 @@
 
 ## 运行截图
 
-![Chapter 01 旅行助手运行截图](images/chapter01-run.webp)
+![Chapter 01 旅行助手运行截图](images/chapter01-run.jpg)
 
 ---
 
